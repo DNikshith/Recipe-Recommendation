@@ -112,10 +112,3 @@ A user enters available ingredients such as "tomato, onion, and cheese" → The 
 
 ---
 
-## Author
-
-**Nikshith Dara**
-
-Frontend Developer | Full Stack Developer
-
-LinkedIn | GitHub | Portfolio

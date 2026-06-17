@@ -1,0 +1,60 @@
+.favorites-page {
+  padding: 20px;
+  background: #fafafa;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.fav-heading {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.favorites-container {
+  display: flex;
+  width: 100%;
+  height: 80vh;
+  gap: 20px;
+}
+
+.favorites-list {
+  width: 30%;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  overflow-y: auto;
+  box-shadow: 0 0 10px #ccc;
+}
+
+.favorite-item {
+  padding: 12px;
+  background: #ffefef;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.favorite-item:hover {
+  background: #ffcece;
+}
+
+.favorites-recipe {
+  width: 70%;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  overflow-y: auto;
+  box-shadow: 0 0 10px #ccc;
+}
+
+.recipe-box {
+  white-space: pre-wrap;
+  font-size: 16px;
+}
+
+.select-text {
+  font-size: 18px;
+  color: gray;
+}

@@ -1,4 +1,4 @@
-# Recipe Recommendation System
+# The Chef Guru
 
 A full-stack web application that helps users discover, search, and explore recipes with personalized recommendations. The platform allows users to find recipes based on ingredients, save favorites, and receive tailored recipe suggestions through an intuitive and responsive interface.
 
